@@ -35,8 +35,8 @@
 ### Installation
 
 ```bash
-git clone https://github.com/khala1391/DS_sentiment-analysis.git
-cd DS_sentiment-analysis
+git clone https://github.com/khala1391/AI_LLM_Sentiment.git
+cd AI_LLM_Sentiment
 
 python -m venv .venv
 .venv\Scripts\Activate.ps1      # Windows PowerShell
@@ -96,7 +96,7 @@ streamlit run app/app.py
 ## Project Structure
 
 ```text
-sentiment_analysis/
+AI_LLM_Sentiment/
 ├── app/
 │   └── app.py                   # Streamlit dashboard
 ├── src/
@@ -114,6 +114,9 @@ sentiment_analysis/
 │   │   └── template.csv         # upload template
 │   └── processed/
 │       └── sample_results.csv   # pre-computed preview (committed)
+├── models/
+│   └── bertopic_model/          # saved BERTopic model (generated at runtime)
+├── assets/                      # static assets
 ├── config.yaml                  # all tunable parameters
 ├── requirements.txt
 └── .gitignore
