@@ -1,0 +1,32 @@
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0
+openpyxl>=3.1.0
+pyyaml>=6.0
+
+# NLP / Thai
+pythainlp>=5.0.0
+emoji>=2.8.0
+langdetect>=1.0.9
+
+# Embeddings & Topic Modeling
+sentence-transformers>=2.7.0
+bertopic>=0.16.0
+umap-learn>=0.5.6
+hdbscan>=0.8.33
+
+# Sentiment (optional HuggingFace transformer)
+transformers>=4.40.0
+torch>=2.0.0
+
+# Dashboard
+streamlit>=1.35.0
+plotly>=5.20.0
+
+# Notebook
+jupyter>=1.0.0
+ipykernel>=6.29.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+missingno>=0.5.2

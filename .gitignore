@@ -1,0 +1,85 @@
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# ── Jupyter ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Streamlit ─────────────────────────────────────────────────────
+.streamlit/secrets.toml
+.streamlit/secrets.toml.example
+
+# ── Large model files ─────────────────────────────────────────────
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+
+# ── Processed / output data ───────────────────────────────────────
+data/processed/*
+# pre-computed preview results — keep in repo so app shows output on first visit
+!data/processed/sample_results.csv
+data/uploads/
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep raw sample data and template
+!data/raw/
+!data/raw/**
+
+# ── OS & editor ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Project planning docs ─────────────────────────────────────────
+project_prompt.md
+
+# ── Secrets & credentials ─────────────────────────────────────────
+*.pem
+*.key
+*_secret*
+*_credentials*
+secrets.yaml
+secrets.json
+
+# ── Logs & temp ───────────────────────────────────────────────────
+*.log
+logs/
+tmp/
+temp/
+.cache/
+*.tmp
+
+# ── HuggingFace cache (large) ─────────────────────────────────────
+.cache/huggingface/

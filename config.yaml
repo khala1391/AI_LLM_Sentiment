@@ -1,0 +1,39 @@
+data:
+  raw_path: data/raw/reviews_th.csv
+  processed_path: data/processed/results.csv
+  template_path: data/raw/template.csv
+
+preprocessing:
+  min_text_length: 5
+  remove_html: true
+  map_emojis: true
+
+sentiment:
+  mode: lexicon          # lexicon | hf_transformer
+  hf_model: cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual
+  batch_size: 32
+  threshold_positive: 0.25
+  threshold_negative: -0.25
+
+topic_model:
+  embedding_model: paraphrase-multilingual-MiniLM-L12-v2
+  min_topic_size: 5
+  n_topics: auto
+  umap_n_components: 5
+  umap_n_neighbors: 15
+  umap_random_state: 42
+  save_path: models/bertopic_model
+
+dashboard:
+  negative_alert_threshold: 0.40
+  page_size: 20
+  max_upload_mb: 50
+  chart_height: 240
+
+profile:
+  image_paths:
+    - assets/profile.png
+    - profile.jpg
+    - profile.png
+  linkedin_url: https://www.linkedin.com/in/yuttapong-m/
+  linkedin_label: yuttapong-m
